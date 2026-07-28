@@ -5,7 +5,7 @@ pipeline {
 
         stage('Clone') {
             steps {
-                echo 'Repository already checked out by Jenkins'
+                echo 'Repository checked out by Jenkins'
             }
         }
 
